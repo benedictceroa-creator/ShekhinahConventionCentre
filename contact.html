@@ -99,6 +99,41 @@
         "@type": "Question",
         "name": "Is there parking available at Shekhinah Convention Centre?",
         "acceptedAnswer": {"@type": "Answer", "text": "Yes. The campus has ample on-site parking for cars and buses, included at no extra charge."}
+      },
+      {
+        "@type": "Question",
+        "name": "How much does it cost to book Shekhinah Convention Centre?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Packages start from ₹350 per person. The final price depends on group size, duration, rooms, meals and the halls you need — WhatsApp or call +91 70938 57222 for a customised quote within 24 hours."}
+      },
+      {
+        "@type": "Question",
+        "name": "How many people can Shekhinah Convention Centre accommodate?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Shekhinah Convention Centre can accommodate large events across five venues: the Main Auditorium seats 615, the AC Mini Hall seats 80, the Non-AC Hall seats 250, the Open Hall seats 300, and the Amphitheatre seats 800. On-campus accommodation is available for 500+ overnight guests."}
+      },
+      {
+        "@type": "Question",
+        "name": "How far is Shekhinah Convention Centre from Hyderabad?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Shekhinah Convention Centre is approximately 1 hour from Hyderabad city centre, located on NH-44 at the Shekhinah Campus, Ramanthapur. It is easily accessible by road from the city."}
+      },
+      {
+        "@type": "Question",
+        "name": "Is accommodation available on the campus?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Yes. The campus offers on-site accommodation for 500+ guests in executive rooms, double and triple sharing rooms, and dormitories — all with attached washrooms. Groups can stay entirely on campus for multi-day retreats."}
+      },
+      {
+        "@type": "Question",
+        "name": "Does Shekhinah provide meals and catering?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Yes. Shekhinah has a fully equipped in-house kitchen and experienced catering team that can serve customised meals for 500+ guests. Breakfast, lunch, dinner and tea breaks are all available."}
+      },
+      {
+        "@type": "Question",
+        "name": "Is the main auditorium air-conditioned?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Yes. The Shekhinah Main Auditorium is fully air-conditioned with push-back reclining chairs for 615 guests. The AC Mini Hall is also fully air-conditioned. The Non-AC Hall, Open Hall and Amphitheatre are naturally ventilated."}
+      },
+      {
+        "@type": "Question",
+        "name": "What types of events does Shekhinah Convention Centre host?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Shekhinah primarily hosts Christian events including church retreats, youth camps, leadership conferences, crusades, revival meetings, annual conventions, worship nights and pastor summits. The campus is designed for multi-day residential events."}
       }
     ]
   }
@@ -125,6 +160,16 @@
     .contact-method .value { font-size:1rem;font-weight:700;color:var(--teal);display:block;margin-bottom:1rem; }
     @media(max-width:1024px){.contact-methods{grid-template-columns:1fr 1fr;}}
     @media(max-width:768px){.contact-methods{grid-template-columns:1fr;}}
+    /* FAQ accordion */
+    .faq-list { max-width:780px;margin:0 auto; }
+    .faq-list details { background:var(--white);border:1px solid var(--border);border-radius:var(--radius);margin-bottom:0.6rem;transition:border-color var(--transition); }
+    .faq-list details[open] { border-color:var(--gold); }
+    .faq-list summary { cursor:pointer;list-style:none;padding:1rem 3rem 1rem 1.25rem;font-weight:700;color:var(--teal-dark);position:relative; }
+    .faq-list summary::-webkit-details-marker { display:none; }
+    .faq-list summary::after { content:'+';position:absolute;right:1.25rem;top:50%;transform:translateY(-50%);font-size:1.4rem;color:var(--gold);font-weight:400; }
+    .faq-list details[open] summary::after { content:'–'; }
+    .faq-list details p { padding:0 1.25rem 1.1rem;font-size:0.93rem; }
+    #faq { scroll-margin-top:90px; }
   </style>
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-S8042290GN"></script>
@@ -364,6 +409,62 @@
             <div class="success-msg" id="form-success"></div>
           </form>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ (moved here from the homepage) -->
+  <section class="section section-alt" id="faq">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-label">FAQs</span>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>How much does it cost to book Shekhinah Convention Centre?</summary>
+          <p>Packages start from ₹350 per person. The final price depends on group size, duration, rooms, meals and the halls you need — WhatsApp or call <a href="tel:+917093857222">+91 70938 57222</a> for a customised quote within 24 hours.</p>
+        </details>
+        <details>
+          <summary>How do I book Shekhinah Convention Centre?</summary>
+          <p>You can book by calling or WhatsApp-ing +91 70938 57222, emailing shekhinahcc@ashajyothi.org.in, or filling in the enquiry form on this page. We respond within 24 hours with a customised quote.</p>
+        </details>
+        <details>
+          <summary>How many people can Shekhinah Convention Centre accommodate?</summary>
+          <p>Shekhinah can host large events across five venues: the Main Auditorium seats 615, the AC Mini Hall seats 80, the Non-AC Hall seats 250, the Open Hall seats 300, and the Amphitheatre seats 800. On-campus accommodation is available for 500+ overnight guests.</p>
+        </details>
+        <details>
+          <summary>How far is Shekhinah Convention Centre from Hyderabad?</summary>
+          <p>About 1 hour from Hyderabad city centre, on NH-44 at the Shekhinah Campus, Ramanthapur. It is easily accessible by road, rail and bus.</p>
+        </details>
+        <details>
+          <summary>Is accommodation available on the campus?</summary>
+          <p>Yes. The campus offers on-site accommodation for 500+ guests in executive rooms, double and triple sharing rooms, and dormitories — all with attached washrooms. Groups can stay entirely on campus for multi-day retreats.</p>
+        </details>
+        <details>
+          <summary>Does Shekhinah provide meals and catering?</summary>
+          <p>Yes. Shekhinah has a fully equipped in-house kitchen and experienced catering team that can serve customised meals for 500+ guests. Breakfast, lunch, dinner and tea breaks are all available.</p>
+        </details>
+        <details>
+          <summary>Is the main auditorium air-conditioned?</summary>
+          <p>Yes. The Main Auditorium is fully air-conditioned with push-back reclining chairs for 615 guests. The AC Mini Hall is also air-conditioned. The Non-AC Hall, Open Hall and Amphitheatre are naturally ventilated.</p>
+        </details>
+        <details>
+          <summary>What types of events does Shekhinah host?</summary>
+          <p>Mainly Christian events — church retreats, youth camps, leadership conferences, crusades, revival meetings, annual conventions, worship nights and pastor summits. The campus is designed for multi-day residential events.</p>
+        </details>
+        <details>
+          <summary>Can I visit the campus before booking?</summary>
+          <p>Yes. We welcome campus tours so you can see the auditorium, accommodation and facilities before committing. Call or WhatsApp +91 70938 57222 to schedule a visit.</p>
+        </details>
+        <details>
+          <summary>How quickly will I receive a quote?</summary>
+          <p>We aim to respond to all enquiries within 24 hours on business days. For urgent requests, WhatsApp or call +91 70938 57222 directly.</p>
+        </details>
+        <details>
+          <summary>Is there parking available?</summary>
+          <p>Yes. The campus has ample on-site parking for cars and buses, included at no extra charge.</p>
+        </details>
       </div>
     </div>
   </section>
