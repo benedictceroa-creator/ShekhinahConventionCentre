@@ -18,8 +18,8 @@
   --radius:     10px;
   --radius-lg:  18px;
   --transition: 0.25s ease;
-  --font-main:  'Outfit', sans-serif;
-  --font-head:  'Outfit', sans-serif;
+  --font-main:  'Google Sans', system-ui, sans-serif;
+  --font-head:  'Google Sans', system-ui, sans-serif;
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -42,11 +42,11 @@ h1, h2, h3, h4 {
   font-family: var(--font-head);
   line-height: 1.2;
   color: var(--teal-dark);
-  font-weight: 800;
-  letter-spacing: -0.01em;
+  font-weight: 700;
+  letter-spacing: -0.015em;
 }
-h1 { font-size: clamp(2rem, 5vw, 3.5rem); font-weight: 900; }
-h2 { font-size: clamp(1.6rem, 3.5vw, 2.6rem); font-weight: 800; }
+h1 { font-size: clamp(2rem, 5vw, 3.5rem); font-weight: 700; }
+h2 { font-size: clamp(1.6rem, 3.5vw, 2.6rem); font-weight: 700; }
 h3 { font-size: clamp(1.2rem, 2.5vw, 1.7rem); font-weight: 700; }
 h4 { font-size: 1.1rem; font-weight: 700; }
 p  { color: var(--text-mid); }
@@ -71,7 +71,7 @@ p  { color: var(--text-mid); }
   font-family: var(--font-main);
   font-weight: 700;
   font-size: 0.92rem;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.01em;
   cursor: pointer;
   border: 2px solid transparent;
   transition: all var(--transition);
